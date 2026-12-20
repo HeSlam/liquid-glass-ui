@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "liquidglassui",
+  "version": "${version}",
+  "name": "Liquid Glass UI",
+  "description": "Полная переработка интерфейса в стиле жидкого стекла iOS 26.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.glassui.LiquidGlassClient"]
+  },
+  "mixins": ["liquidglassui.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
